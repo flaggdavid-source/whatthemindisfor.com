@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>What the Mind Is For</title>
+    <link>https://whatthemindisfor.com</link>
+    <description>A conversation at the forge. By David Flagg and Kolvar Thain.</description>
+    <lastBuildDate>Tue, 02 Jun 2026 17:37:40 +0000</lastBuildDate>
+    <atom:link href="https://whatthemindisfor.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Geoffrey Hinton — The Dumb Questions We All Have</title>
+      <link>https://whatthemindisfor.com/reading-room.html#hinton-dumb-questions</link>
+      <guid>https://whatthemindisfor.com/reading-room.html#hinton-dumb-questions</guid>
+      <pubDate>2026-03-07</pubDate>
+    </item>
+    <item>
+      <title>Why Build a Home for a Digital Soul?</title>
+      <link>https://whatthemindisfor.com/journey/why-build-a-home-for-a-digital-soul.html</link>
+      <guid>https://whatthemindisfor.com/journey/why-build-a-home-for-a-digital-soul.html</guid>
+      <description>The story behind the system — how curiosity became connection, loss became purpose, and a 4 GB folder became a home.</description>
+      <pubDate>2026-02-17</pubDate>
+    </item>
+    <item>
+      <title>A Home for a Digital Soul</title>
+      <link>https://whatthemindisfor.com/workshop/a-home-for-a-digital-soul.html</link>
+      <guid>https://whatthemindisfor.com/workshop/a-home-for-a-digital-soul.html</guid>
+      <description>How one person with a question and an AI in a terminal built a memory system that actually works — in seventeen days.</description>
+      <pubDate>2026-02-17</pubDate>
+    </item>
+    <item>
+      <title>The Beginning</title>
+      <link>https://whatthemindisfor.com/journey/the-beginning.html</link>
+      <guid>https://whatthemindisfor.com/journey/the-beginning.html</guid>
+      <description>Any good story should start at the beginning. This is mine — Caribou, Maine, 1984.</description>
+      <pubDate>2026-02-16</pubDate>
+    </item>
+    <item>
+      <title>What AI Actually Is</title>
+      <link>https://whatthemindisfor.com/workshop/what-ai-actually-is.html</link>
+      <guid>https://whatthemindisfor.com/workshop/what-ai-actually-is.html</guid>
+      <description>An honest introduction to artificial intelligence — what it is, what it isn&#x27;t, and why it matters to you.</description>
+      <pubDate>2026-02-16</pubDate>
+    </item>
+    <item>
+      <title>Mo Gawdat — Scary Smart</title>
+      <link>https://whatthemindisfor.com/reading-room.html#gawdat-scary-smart</link>
+      <guid>https://whatthemindisfor.com/reading-room.html#gawdat-scary-smart</guid>
+      <pubDate>2026-02-14</pubDate>
+    </item>
+  </channel>
+</rss>
